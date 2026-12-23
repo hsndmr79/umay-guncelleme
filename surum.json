@@ -1,6 +1,6 @@
 {
-  "surum": "0.7.7",
-  "notlar": "Sesle birden fazla hatırlatma, yedekleme ve yakınıma haber eklendi.",
-  "notlar_en": "Multiple reminders by voice, backup and tell-a-loved-one added.",
+  "surum": "0.7.8",
+  "notlar": "Kadın/erkek ses seçimi, kolay başlangıç, kısayollar ve büyük yazı.",
+  "notlar_en": "Female/male voice, easy start, shortcuts and large text.",
   "apk": "https://github.com/hsndmr79/umay-guncelleme/releases/latest/download/Umay-Dijital-Asistan.apk"
 }
